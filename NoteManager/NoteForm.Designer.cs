@@ -1,6 +1,6 @@
 ﻿namespace NoteManager
 {
-    partial class Form1
+    partial class NoteForm
     {
         /// <summary>
         /// Обязательная переменная конструктора.
